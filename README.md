@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Adan 👋
 
-<!--
-**adan-solutions/adan-solutions** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm passionate about technology, AI, and solving complex problems.
 
-Here are some ideas to get you started:
+## About me
+- Interested in building practical technology projects
+- Exploring AI and software development
+- I enjoy turning problems into structured solutions
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm learning
+- Git and GitHub
+- Python
+- AI application development
+
+## Projects
+My projects will appear here as I build and publish them.
